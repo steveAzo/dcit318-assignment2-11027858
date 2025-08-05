@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\dcit318-assignment2-11027858\bin\Debug\net6.0\dcit318-assignment2-11027858.exe
+C:\Users\User\Desktop\dcit318-assignment2-11027858\bin\Debug\net6.0\dcit318-assignment2-11027858.deps.json
+C:\Users\User\Desktop\dcit318-assignment2-11027858\bin\Debug\net6.0\dcit318-assignment2-11027858.runtimeconfig.json
+C:\Users\User\Desktop\dcit318-assignment2-11027858\bin\Debug\net6.0\dcit318-assignment2-11027858.dll
+C:\Users\User\Desktop\dcit318-assignment2-11027858\bin\Debug\net6.0\dcit318-assignment2-11027858.pdb
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.AssemblyInfo.cs
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.dll
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\refint\dcit318-assignment2-11027858.dll
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.pdb
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\dcit318-assignment2-11027858.genruntimeconfig.cache
+C:\Users\User\Desktop\dcit318-assignment2-11027858\obj\Debug\net6.0\ref\dcit318-assignment2-11027858.dll
